@@ -1,0 +1,492 @@
+[{
+    "nome": "Dispatch",
+    "descrição": "jogo de escolhas,herois,viloes e muita ação",
+    "link": "https://store.steampowered.com/app/2592160/Dispatch/",
+    "ano": 2025,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/2592160/header.jpg",
+    "carrossel": [
+        "https://tse1.mm.bing.net/th/id/OIP.MjXeZTz0z4-v9o6ysbq2bQHaEK?pid=Api&P=0&h=180",
+        "https://tse4.mm.bing.net/th/id/OIP.pFKMYXzXxNIvDhy8sb3ZdwHaEK?pid=Api&P=0&h=180",
+        "https://tse3.mm.bing.net/th/id/OIP.g2SAcOW0SJhRq_tucgefGAHaEK?pid=Api&P=0&h=180"
+    ]
+},
+{
+    "nome": "Hogwarts Legacy",
+    "descrição": "Jogo de RPG de ação ambientado no mundo bruxo de Harry Potter.",
+    "link": "https://store.steampowered.com/app/990080/Hogwarts_Legacy/",
+    "ano": 2023,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/990080/header.jpg",
+    "carrossel": [
+        "https://tse1.mm.bing.net/th/id/OIP.nMMxqfUVPBt29sYPdqEUVwHaEK?pid=Api&P=0&h=180",
+        "https://tse3.mm.bing.net/th/id/OIP.J9Gjp5qp67Jpp2wSzFw8rQHaEK?pid=Api&P=0&h=180",
+        "https://tse4.mm.bing.net/th/id/OIP.eX0_raddXbJzB5R04raj6AHaEK?pid=Api&P=0&h=180"
+    ]
+},
+{
+    "nome": "The Last of Us Part I",
+    "descrição": "Jogo de ação e aventura em terceira pessoa, ambientado em um mundo pós-apocalíptico.",
+    "link": "https://store.steampowered.com/app/1593500/The_Last_of_Us_Part_I/",
+    "ano": 2022,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg",
+    "carrossel": [
+        "https://tse1.mm.bing.net/th/id/OIP.Ktbu5eDH24AUrAl-LAQXNgHaDH?pid=Api&P=0&h=180",
+        "https://tse3.mm.bing.net/th/id/OIP.b9Ay3l45N1dX01lDw17ZRQHaEK?pid=Api&P=0&h=180",
+        "https://tse1.mm.bing.net/th/id/OIP.iBGZkKnrobSHkFd5uArmAgHaEK?pid=Api&P=0&h=180"
+    ]
+},
+{
+    "nome": "The Legend of Zelda: Breath of the Wild",
+    "descrição": "Uma aventura épica em um mundo aberto cheio de mistérios, onde você explora Hyrule livremente.",
+    "link": "https://www.zelda.com/breath-of-the-wild/",
+    "ano": 2017,
+    "imagem": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/t/the-legend-of-zelda-breath-of-the-wild-switch/hero",
+    "carrossel": [
+        "https://tse4.mm.bing.net/th/id/OIP.Re_2AwF_jumA31wddEw3qgHaEK?pid=Api&P=0&h=180",
+        "https://tse3.mm.bing.net/th/id/OIP.WZavjoXH1eW70ET0X_-eewHaEK?pid=Api&P=0&h=180",
+        "http://cdn.wccftech.com/wp-content/uploads/2016/06/The-Legend-of-Zelda-Breath-of-the-Wild.jpg"
+    ]
+},
+{
+    "nome": "The Witcher 3: Wild Hunt",
+    "descrição": "RPG de fantasia com uma história envolvente e um mundo vasto cheio de missões e personagens memoráveis.",
+    "link": "https://thewitcher.com/en/witcher3",
+    "ano": 2015,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg",
+    "carrossel": [
+        "https://tse3.mm.bing.net/th/id/OIP.tnlhpCGGw6Z5zTwxikKDMAHaEK?pid=Api&P=0&h=180",
+        "https://tse3.mm.bing.net/th/id/OIP.gzDYP58aco7jQU0oMyP0fAHaEK?pid=Api&P=0&h=180",
+        "https://tse4.mm.bing.net/th/id/OIP.BcAZw8qEDqhU8AAb8ztBTwHaEK?pid=Api&P=0&h=180"
+    ]
+},
+{
+    "nome": "Red Dead Redemption 2",
+    "descrição": "Uma jornada épica no velho oeste americano, com gráficos impressionantes e uma história profunda.",
+    "link": "https://www.rockstargames.com/reddeadredemption2",
+    "ano": 2018,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg",
+    "carrossel": [
+        "https://images.hdqwalls.com/wallpapers/red-dead-redemption-2-2023-5k-hw.jpg",
+        "https://tse3.mm.bing.net/th/id/OIP.xFC5tWvUnOPQgau4N9hH2gHaEK?pid=Api&P=0&h=180",
+        "https://tse1.mm.bing.net/th/id/OIP.TEtVHw1a_vEvb2CGy3jRbAHaEK?pid=Api&P=0&h=180"
+    ]
+},
+{
+    "nome": "Minecraft",
+    "descrição": "Jogo de sandbox infinito onde você pode construir e explorar mundos gerados proceduralmente.",
+    "link": "https://www.minecraft.net/pt-br",
+    "ano": 2011,
+    "imagem": "https://tse1.mm.bing.net/th/id/OIP.3sN6pbWgbaZgc790JgiOfwHaEK?pid=Api&P=0&h=180",
+    "carrossel": [
+        "https://www.minecraft.net/content/dam/games/minecraft/key-art/minecraft-caves-and-cliffs-key-art.jpg",
+        "https://www.minecraft.net/content/dam/games/minecraft/screenshots/minecraft-nether-update-screenshot-1.jpg",
+        "https://www.minecraft.net/content/dam/games/minecraft/screenshots/minecraft-village-and-pillage-screenshot-1.jpg"
+    ]
+},
+{
+    "nome": "God of War",
+    "descrição": "Uma reinvenção da franquia, seguindo Kratos e seu filho Atreus na mitologia nórdica.",
+    "link": "https://www.playstation.com/pt-br/games/god-of-war/",
+    "ano": 2018,
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2217/LsaRVLF2IU2L1FNtu9d3MKLq.jpg",
+    "carrossel": [
+        "https://tse2.mm.bing.net/th/id/OIP.GRGf3Jspdp0w-iMChZjOYQHaEK?pid=Api&P=0&h=180",
+        "https://tse3.mm.bing.net/th/id/OIP.0LM1lnXOT9-yxzkowugYjQHaEK?pid=Api&P=0&h=180",
+        "https://tse1.mm.bing.net/th/id/OIP.BZbLA7iwLQ8O01F2YfcnsgHaEK?pid=Api&P=0&h=180"
+    ]
+},
+{
+    "nome": "Cyberpunk 2077",
+    "descrição": "RPG de ação em mundo aberto ambientado em Night City, uma metrópole futurista obcecada por poder.",
+    "link": "https://www.cyberpunk.net/pt-br",
+    "ano": 2020,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
+    "carrossel": [
+        "https://tse4.mm.bing.net/th/id/OIP.UONSGZC7aJ4fzemTLqI4RgHaEK?pid=Api&P=0&h=180",
+        "https://tse1.mm.bing.net/th/id/OIP.InMm9VtFoquPAPDqe409uAHaDx?pid=Api&P=0&h=180",
+        "https://tse3.mm.bing.net/th/id/OIP.kMd_h1GVkN1BMN2xf_NvQAHaEK?pid=Api&P=0&h=180"
+    ]
+},
+{
+    "nome": "Among Us",
+    "descrição": "Jogo multiplayer de dedução social onde tripulantes devem encontrar os impostores entre eles.",
+    "link": "https://www.innersloth.com/games/among-us/",
+    "ano": 2018,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/945360/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/945360/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/945360/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/945360/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Fortnite",
+    "descrição": "Battle royale gratuito com modo construção e constantes atualizações e eventos.",
+    "link": "https://www.epicgames.com/fortnite/pt-BR/home",
+    "ano": 2017,
+    "imagem": "https://cdn2.unrealengine.com/7up-v2-3840x2160-e11fc91a84d6.jpg",
+    "carrossel": [
+        "https://cdn2.unrealengine.com/fortnite-battle-royale-chapter-4-season-4-1920x1080-1920x1080-7e0058759c9d.jpg",
+        "https://cdn2.unrealengine.com/fortnite-battle-royale-chapter-4-season-3-1920x1080-1920x1080-7e0058759c9d.jpg",
+        "https://cdn2.unrealengine.com/fortnite-battle-royale-chapter-4-season-2-1920x1080-1920x1080-7e0058759c9d.jpg"
+    ]
+},
+{
+    "nome": "League of Legends",
+    "descrição": "MOBA competitivo com centenas de campeões únicos e partidas intensas de 5v5.",
+    "link": "https://www.leagueoflegends.com/pt-br/",
+    "ano": 2009,
+    "imagem": "https://cdn1.epicgames.com/offer/24b9b5e323bc40eea252a10cdd3b2f10/LOL_2560x1440-98749e0d718e82d27a084941939bc9d3",
+    "carrossel": [
+        "https://images.contentstack.io/v3/assets/blt731acb42bb3d1659/blt9c3c5a543d940a62/5d0a8463782e850b3c8f4b5d/LoL_Screenshot_01.jpg",
+        "https://images.contentstack.io/v3/assets/blt731acb42bb3d1659/blt9c3c5a543d940a63/5d0a8463782e850b3c8f4b5d/LoL_Screenshot_02.jpg",
+        "https://images.contentstack.io/v3/assets/blt731acb42bb3d1659/blt9c3c5a543d940a64/5d0a8463782e850b3c8f4b5d/LoL_Screenshot_03.jpg"
+    ]
+},
+{
+    "nome": "Valorant",
+    "descrição": "FPS tático 5v5 com habilidades especiais e foco em estratégia e trabalho em equipe.",
+    "link": "https://playvalorant.com/pt-br/",
+    "ano": 2020,
+    "imagem": "http://noticias.maisesports.com.br/wp-content/uploads/2024/08/valorant-para-consoles-1200x630.jpg",
+    "carrossel": [
+        "https://images.contentstack.io/v3/assets/blt731acb42bb3d1659/blt9c3c5a543d940a65/5d0a8463782e850b3c8f4b5d/VALORANT_Screenshot_01.jpg",
+        "https://images.contentstack.io/v3/assets/blt731acb42bb3d1659/blt9c3c5a543d940a66/5d0a8463782e850b3c8f4b5d/VALORANT_Screenshot_02.jpg",
+        "https://images.contentstack.io/v3/assets/blt731acb42bb3d1659/blt9c3c5a543d940a67/5d0a8463782e850b3c8f4b5d/VALORANT_Screenshot_03.jpg"
+    ]
+},
+{
+    "nome": "Genshin Impact",
+    "descrição": "RPG de ação em mundo aberto com animações estilo anime e sistema de elementos.",
+    "link": "https://genshin.hoyoverse.com/pt-br/",
+    "ano": 2020,
+    "imagem": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/01/genshin-impact-main-characters-resting.jpg",
+    "carrossel": [
+        "https://genshin.hoyoverse.com/_next/static/images/p1-8c0e0d7a3d3a4b5c9d5e6f7a8b9c0d1e.jpg",
+        "https://genshin.hoyoverse.com/_next/static/images/p2-8c0e0d7a3d3a4b5c9d5e6f7a8b9c0d1e.jpg",
+        "https://genshin.hoyoverse.com/_next/static/images/p3-8c0e0d7a3d3a4b5c9d5e6f7a8b9c0d1e.jpg"
+    ]
+},
+{
+    "nome": "Apex Legends",
+    "descrição": "Battle royale com heróis únicos e jogabilidade em equipe focada em movimento.",
+    "link": "https://www.ea.com/pt-br/games/apex-legends",
+    "ano": 2019,
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.x63ZtARW1O4jLCZT3KHEXwHaEK?pid=Api&P=0&h=180",
+    "carrossel": [
+        "https://media.contentapi.ea.com/content/dam/apex-legends/images/2019/01/apex-legends-gallery-02-ad.jpg",
+        "https://media.contentapi.ea.com/content/dam/apex-legends/images/2019/01/apex-legends-gallery-03-ad.jpg",
+        "https://media.contentapi.ea.com/content/dam/apex-legends/images/2019/01/apex-legends-gallery-04-ad.jpg"
+    ]
+},
+{
+    "nome": "Elden Ring",
+    "descrição": "RPG de ação em mundo aberto com elementos de fantasia sombria.",
+    "link": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+    "ano": 2022,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/1245620/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1245620/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1245620/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Horizon Zero Dawn",
+    "descrição": "Jogo de ação e aventura em mundo aberto com máquinas robóticas em um mundo pós-apocalíptico.",
+    "link": "https://store.playstation.com/pt-br/product/UP9000-CUSA00367_00-HORIZONZERODAW00",
+    "ano": 2017,
+    "imagem": "https://cdn1.epicgames.com/3328b08ac1c14540aa265a1a85c07839/offer/hzd_wide-2560x1440-bd312be05c49cf339097777c493cb899.jpg",
+    "carrossel": [
+        "https://tse4.mm.bing.net/th/id/OIP.E9g9hNrqqAyC-R7JY9vfhgHaEK?pid=Api&P=0&h=180",
+        "https://tse1.mm.bing.net/th/id/OIP.BFob_uD0KsWtipgxVBiS4gHaEK?pid=Api&P=0&h=180",
+        "https://tse4.mm.bing.net/th/id/OIP.ldGe97YTsWrdQIK4tRssOQHaEK?pid=Api&P=0&h=180"
+    ]
+},
+{
+    "nome": "Spider-Man",
+    "descrição": "Jogo de ação e aventura em mundo aberto como o Homem-Aranha em Nova York.",
+    "link": "https://store.playstation.com/pt-br/product/UP9000-CUSA02299_00-MARVELSSPIDERMAN",
+    "ano": 2018,
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.Re2cwNo5fLv7jTRQyMnL_gAAAA?pid=Api&P=0&h=180",
+    "carrossel": [
+        "https://tse4.mm.bing.net/th/id/OIP.GtOO-fqSW8i7tlVLsYqjIQHaEK?pid=Api&P=0&h=180",
+        "hhttps://tse4.mm.bing.net/th/id/OIP.XasjQGEYLsuXdEdZDB6iEQHaEK?pid=Api&P=0&h=180",
+        "https://tse3.mm.bing.net/th/id/OIP.hgDB1sANKas6t_blY_ayJQHaEK?pid=Api&P=0&h=180"
+    ]
+},
+{
+    "nome": "Bloodborne",
+    "descrição": "RPG de ação com elementos de horror gótico em um mundo vitoriano sombrio.",
+    "link": "https://store.playstation.com/pt-br/product/UP9000-CUSA00900_00-BLOODBORNE000000",
+    "ano": 2015,
+    "imagem": "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA00900_00-BLOODBORNE000000/1603992973000/image",
+    "carrossel": [
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA00900_00-BLOODBORNE01/1603992973000/image",
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA00900_00-BLOODBORNE02/1603992973000/image",
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA00900_00-BLOODBORNE03/1603992973000/image"
+    ]
+},
+{
+    "nome": "Sekiro: Shadows Die Twice",
+    "descrição": "Jogo de ação e aventura com elementos de stealth ambientado no Japão feudal.",
+    "link": "https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice/",
+    "ano": 2019,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/814380/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/814380/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/814380/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Dark Souls III",
+    "descrição": "RPG de ação desafiador com mundo sombrio e combate tático.",
+    "link": "https://store.steampowered.com/app/374320/DARK_SOULS_III/",
+    "ano": 2016,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/374320/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/374320/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/374320/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/374320/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Nier: Automata",
+    "descrição": "RPG de ação com história profunda em um mundo pós-apocalíptico.",
+    "link": "https://store.steampowered.com/app/524220/Nier_Automata/",
+    "ano": 2017,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/524220/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/524220/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/524220/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/524220/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Persona 5 Royal",
+    "descrição": "RPG com elementos de simulador social e combate por turnos.",
+    "link": "https://store.steampowered.com/app/1687950/Persona_5_Royal/",
+    "ano": 2022,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1687950/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/1687950/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1687950/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1687950/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Final Fantasy VII Remake",
+    "descrição": "RPG de ação reimaginando o clássico de 1997 com gráficos modernos.",
+    "link": "https://store.steampowered.com/app/1466860/FINAL_FANTASY_VII_REMAKE_INTERGRADE/",
+    "ano": 2022,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1466860/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/1466860/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1466860/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1466860/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Resident Evil Village",
+    "descrição": "Jogo de terror de sobrevivência em primeira pessoa.",
+    "link": "https://store.steampowered.com/app/1196590/Resident_Evil_Village/",
+    "ano": 2021,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1196590/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/1196590/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1196590/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1196590/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Demon's Souls",
+    "descrição": "Remake do clássico RPG de ação que originou a série Souls.",
+    "link": "https://store.playstation.com/pt-br/product/UP9000-CUSA17134_00-DEMONSSOULS00000",
+    "ano": 2020,
+    "imagem": "https://www.psu.com/wp/wp-content/uploads/2020/06/Demons-souls-remake-news-reviews-videos-1.jpg",
+    "carrossel": [
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA17134_00-DEMONSSOULS01/1603992973000/image",
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA17134_00-DEMONSSOULS02/1603992973000/image",
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA17134_00-DEMONSSOULS03/1603992973000/image"
+    ]
+},
+{
+    "nome": "Returnal",
+    "descrição": "Jogo de ação e roguelike com elementos de horror psicológico.",
+    "link": "https://store.playstation.com/pt-br/product/UP9000-CUSA12956_00-RETURNAL00000000",
+    "ano": 2021,
+    "imagem": "https://gmedia.playstation.com/is/image/SIEPDC/returnal-keyart-01-ps5-en-25feb21?$facebook$",
+    "carrossel": [
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA12956_00-RETURNAL01/1603992973000/image",
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA12956_00-RETURNAL02/1603992973000/image",
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA12956_00-RETURNAL03/1603992973000/image"
+    ]
+},
+{
+    "nome": "Ratchet & Clank: Rift Apart",
+    "descrição": "Jogo de plataforma e aventura com gráficos impressionantes e jogabilidade rápida.",
+    "link": "https://store.playstation.com/pt-br/product/UP9000-CUSA25712_00-RATCHETRIFTAPART",
+    "ano": 2021,
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.qhamlOP-BoEsvrWMZrlengHaEK?pid=Api&P=0&h=180",
+    "carrossel": [
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA25712_00-RATCHETRIFT01/1603992973000/image",
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA25712_00-RATCHETRIFT02/1603992973000/image",
+        "https://store.playstation.com/store/api/chihiro/00_09_000/container/BR/en/99/UP9000-CUSA25712_00-RATCHETRIFT03/1603992973000/image"
+    ]
+},
+{
+    "nome": "Death Stranding",
+    "descrição": "Jogo de ação e aventura único com foco em conexão e entrega.",
+    "link": "https://store.steampowered.com/app/1190460/Death_Stranding/",
+    "ano": 2019,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1190460/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/1190460/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1190460/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1190460/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Control",
+    "descrição": "Jogo de ação e aventura com elementos sobrenaturais e combate psíquico.",
+    "link": "https://store.steampowered.com/app/870780/Control/",
+    "ano": 2019,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/870780/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/870780/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/870780/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/870780/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Metro Exodus",
+    "descrição": "FPS de sobrevivência em mundo pós-apocalíptico com elementos de horror.",
+    "link": "https://store.steampowered.com/app/412020/Metro_Exodus/",
+    "ano": 2019,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/412020/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/412020/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/412020/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/412020/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Doom Eternal",
+    "descrição": "FPS de ação rápida com combate intenso contra demônios.",
+    "link": "https://store.steampowered.com/app/782330/DOOM_Eternal/",
+    "ano": 2020,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/782330/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/782330/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/782330/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/782330/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Hades",
+    "descrição": "Roguelike com mitologia grega e combate rápido.",
+    "link": "https://store.steampowered.com/app/1145360/Hades/",
+    "ano": 2020,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/1145360/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1145360/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1145360/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Hollow Knight",
+    "descrição": "Metroidvania com exploração profunda e combate desafiador.",
+    "link": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+    "ano": 2017,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/367520/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/367520/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/367520/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Ori and the Will of the Wisps",
+    "descrição": "Metroidvania com visuais deslumbrantes e história emocionante.",
+    "link": "https://store.steampowered.com/app/1057090/Ori_and_the_Will_of_the_Wisps/",
+    "ano": 2020,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1057090/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/1057090/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1057090/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/1057090/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Celeste",
+    "descrição": "Jogo de plataforma com narrativa sobre superação e desafio.",
+    "link": "https://store.steampowered.com/app/504230/Celeste/",
+    "ano": 2018,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/504230/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/504230/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/504230/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/504230/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Cuphead",
+    "descrição": "Jogo de ação com estilo visual dos anos 30 e chefes desafiadores.",
+    "link": "https://store.steampowered.com/app/268910/Cuphead/",
+    "ano": 2017,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/268910/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/268910/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/268910/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/268910/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Undertale",
+    "descrição": "RPG único com sistema de combate inovador e história cativante.",
+    "link": "https://store.steampowered.com/app/391540/Undertale/",
+    "ano": 2015,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/391540/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/391540/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/391540/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/391540/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Stardew Valley",
+    "descrição": "Simulador de fazenda com elementos de RPG e relacionamentos.",
+    "link": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+    "ano": 2016,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/413150/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/413150/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/413150/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Terraria",
+    "descrição": "Jogo de aventura e construção em mundo 2D com exploração e combate.",
+    "link": "https://store.steampowered.com/app/105600/Terraria/",
+    "ano": 2011,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/105600/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/105600/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/105600/ss_3.jpg"
+    ]
+},
+{
+    "nome": "Dead Cells",
+    "descrição": "Roguelike com combate rápido e exploração de masmorras.",
+    "link": "https://store.steampowered.com/app/588650/Dead_Cells/",
+    "ano": 2018,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/588650/header.jpg",
+    "carrossel": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/588650/ss_1.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/588650/ss_2.jpg",
+        "https://cdn.akamai.steamstatic.com/steam/apps/588650/ss_3.jpg"
+    ]
+}]
